@@ -2,6 +2,10 @@
 
 General-purpose MCP server providing utility tools for Computer Agent ecosystem integration.
 
+<a href="https://glama.ai/mcp/servers/@danfmaia/util-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@danfmaia/util-mcp/badge" alt="Utility Server MCP server" />
+</a>
+
 ## Features
 
 ### DateTime Tools ⭐ NEW
